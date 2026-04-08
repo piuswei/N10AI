@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "lJPyUVM9SXQ=",
+  "success": true,
+  "projectFilePath": "C:\\專案程式\\LLM測試\\N10AI\\N10AI.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\piuswei\\.nuget\\packages\\microsoft.extensions.ai\\10.4.1\\microsoft.extensions.ai.10.4.1.nupkg.sha512",
+    "C:\\Users\\piuswei\\.nuget\\packages\\microsoft.extensions.ai.abstractions\\10.4.1\\microsoft.extensions.ai.abstractions.10.4.1.nupkg.sha512",
+    "C:\\Users\\piuswei\\.nuget\\packages\\microsoft.extensions.ai.ollama\\9.7.0-preview.1.25356.2\\microsoft.extensions.ai.ollama.9.7.0-preview.1.25356.2.nupkg.sha512",
+    "C:\\Users\\piuswei\\.nuget\\packages\\system.numerics.tensors\\10.0.4\\system.numerics.tensors.10.0.4.nupkg.sha512"
+  ],
+  "logs": []
+}
